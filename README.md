@@ -4,6 +4,8 @@
 
 عدّاد تنازلي حيّ لنهاية السنة بـ**أربعة أشكال**، و**خيط معلّق** تسحبه فتتغير ألوان الصفحة كلها بموجة لونية تنتشر من مكان الخيط.
 
+<p align="center"><a href="https://rexarsystems.github.io/year-countdown/"><img src="2026.gif" alt="عرض متحرك لعدّاد نهاية السنة" width="528"></a></p>
+
 ### 👈 [جرّبه الآن: صفحة العرض الحية](https://rexarsystems.github.io/year-countdown/)
 
 - ملف واحد `year-countdown.js` (نحو ٣٨ كيلوبايت)، **بلا أي مكتبة**.
