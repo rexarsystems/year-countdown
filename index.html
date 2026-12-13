@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a0c16">
+<title>كم تبقى على نهاية العام؟</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script src="year-countdown.js" defer></script>
+<style>
+  *{box-sizing:border-box}
+  html{background:var(--yc-bg,#0a0c16);color:var(--yc-fg,#eef0ff)}
+  body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:56px 18px 40px;font-family:'Noto Kufi Arabic',system-ui,sans-serif;overflow-x:hidden;
+    background:
+      radial-gradient(800px 500px at 85% -10%,color-mix(in oklab,var(--yc-accent,#7b8cff) 16%,transparent),transparent 70%),
+      radial-gradient(700px 500px at 0% 110%,color-mix(in oklab,var(--yc-accent-2,#d3a8ff) 12%,transparent),transparent 70%)}
+  main{width:100%;max-width:560px;text-align:center}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;color:var(--yc-muted,#7f86ad);letter-spacing:.04em;margin-bottom:12px}
+  .eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--yc-accent,#7b8cff);box-shadow:0 0 10px var(--yc-accent,#7b8cff)}
+  h1{font-size:clamp(24px,5vw,36px);font-weight:800;line-height:1.35;margin:0 0 8px;letter-spacing:-.01em}
+  p{color:var(--yc-muted,#7f86ad);margin:0 0 30px;font-size:14px;line-height:1.9}
+  footer{margin-top:30px;font-size:12.5px;color:var(--yc-muted,#7f86ad)}
+  footer a{color:var(--yc-fg,#eef0ff);text-decoration:none;font-weight:700}
+</style>
+</head>
+<body>
+<yc-cord></yc-cord>
+<main>
+  <div class="eyebrow"><i></i>عدّاد حيّ</div>
+  <h1>كم تبقى على نهاية العام؟</h1>
+  <p>اختر شكل العدّاد من الشريط أسفله، واسحب الخيط المعلّق أعلى الصفحة لتغيير الألوان.</p>
+  <year-countdown switcher></year-countdown>
+  <footer>مقدم من <a href="https://rexar.net" target="_blank" rel="noopener">Rexar Systems</a></footer>
+</main>
+</body>
+</html>
