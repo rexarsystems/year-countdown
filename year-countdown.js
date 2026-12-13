@@ -493,7 +493,7 @@
   svg{position:absolute;left:0;top:0;overflow:visible;width:1px;height:1px;pointer-events:none}
   .rope{fill:none;stroke:color-mix(in oklab,var(--fg) 60%,transparent);stroke-width:1.6;stroke-linecap:round}
   .anchor{fill:var(--fg)}
-  .knob{position:absolute;left:0;top:0;width:30px;height:42px;margin:-6px 0 0 -15px;border:0;padding:0;background:none;cursor:grab;touch-action:none;outline:none}
+  .knob{position:absolute;left:0;top:0;user-select:none;-webkit-user-select:none;width:30px;height:42px;margin:-6px 0 0 -15px;border:0;padding:0;background:none;cursor:grab;touch-action:none;outline:none}
   .knob:active{cursor:grabbing}
   .bead{position:absolute;left:5px;top:0;width:20px;height:34px;border-radius:10px 10px 12px 12px;
     background:linear-gradient(160deg,color-mix(in oklab,var(--fg) 92%,#fff),color-mix(in oklab,var(--fg) 70%,#000));
@@ -532,7 +532,7 @@
 
       var k = this.$knob, start = null, moved = 0;
       k.addEventListener('pointerdown', function (e) {
-        k.setPointerCapture(e.pointerId); self.drag = true; moved = 0;
+        e.preventDefault(); k.setPointerCapture(e.pointerId); self.drag = true; moved = 0;
         start = { x: e.clientX - self.p.x, y: e.clientY - self.p.y };
       });
       k.addEventListener('pointermove', function (e) {
